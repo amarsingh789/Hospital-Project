@@ -223,13 +223,6 @@ const Telehealth = () => {
         </div>, 
         { duration: 5000, icon: '✅' }
       );
-      
-      console.log("🚀 Payload going to DB:", {
-        specialty: bookingData.specialty,
-        appointmentDate: bookingData.date,
-        timeSlot: bookingData.time,
-        reason: bookingData.reason
-      });
 
       setIsBookingOpen(false);
       setBookingData({ specialty: "", doctor: "", date: null, time: "", reason: "" });

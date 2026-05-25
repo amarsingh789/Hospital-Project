@@ -4,8 +4,7 @@ import config from "./config.js";
 
 async function connectDB(){
     await mongoose.connect(config.MONGO_URI)
-
-    console.log("Database is successfully connect")
+    console.log("✓ MongoDB connected")
 }
 
 export default connectDB;

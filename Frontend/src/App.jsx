@@ -56,11 +56,10 @@ const App = () => {
       }
 
       try {
-        const res = await api.get("http://localhost:5000/api/user", {
+        const res = await api.get("/api/user", {
           headers: {
             Authorization: `Bearer ${savedToken}`,
-          },
-          withCredentials: true,
+          }
         });
 
         if (res.data && res.data.user) {
@@ -72,11 +71,7 @@ const App = () => {
           );
         }
       } catch (err) {
-        console.error(
-          "No active session found. Please login.",
-          err.response?.data?.message || err.message,
-        );
-        localStorage.removeItem("ziva_token"); // Token hata do kyunki expire/galat hai
+        localStorage.removeItem("ziva_token");
         dispatch(logout());
       } finally {
         setIsCheckingAuth(false);
