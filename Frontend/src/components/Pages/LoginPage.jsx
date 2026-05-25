@@ -49,14 +49,12 @@ const LoginPage = () => {
   // 3. API Call: Login Handler
   const onSubmit = async (values) => {
     setLoading(true);
-    console.log("Submitting Login:", values);
     try {
       // API call (Credentials true for cookies if used later)
       const res = await axios.post(`${API_URL}/api/login`, values, {
         withCredentials: true,
       });
 
-      console.log("Login Success:", res.data);
 
       localStorage.setItem("ziva_token", res.data.accessToken);
       dispatch(

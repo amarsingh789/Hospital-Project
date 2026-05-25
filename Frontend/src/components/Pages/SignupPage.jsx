@@ -57,30 +57,9 @@ const SignupPage = () => {
   const dispatch = useDispatch()
   const onSumbit = async (values) => {
     setLoading(true)
-    // console.log("Submitting Signup:", values);
-    // try{
-    //   const res = await axios.post('http://localhost:5000/api/register', values)
-    //   console.log("Signup Success:", res.data)
-    //   alert("Account created successfully! Please login.");
-    // }catch(error){
-    //   console.error("Signup Error:", error.response?.data?.message);
-    //   form.setError("root", {
-    //     message: error.response?.data?.message || "Failed to create account. Try again.",
-    //   });
-    // }finally {
-    //   setLoading(false);
-    // }
-
-    // const dataToSend = { ...values };
-    // if (dataToSend.mobileNumber === "") {
-    //   delete dataToSend.mobileNumber; 
-    // }
-
-    console.log("Submitting Signup:", values);
     
     try {
       const res = await axios.post(`${API_URL}/api/register`, values);
-      console.log("Signup Success:", res.data);
       
       dispatch(loginSuccess({
         user: res.data.user,
