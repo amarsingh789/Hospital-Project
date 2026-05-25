@@ -1,5 +1,12 @@
 # Hospital Project - Ziva Healthcare Platform
 
+<div align="center">
+
+  <h3>
+    🚀 <a href="https://ziva-care.vercel.app/">View Live Demo</a> 🚀
+  </h3>
+</div>
+
 A comprehensive full-stack healthcare management system built with modern web technologies. This platform enables patients to book appointments, track health vitals, access AI-powered health advice, and manage medical records seamlessly.
 
 ![Status](https://img.shields.io/badge/Status-Active%20Development-blue)
